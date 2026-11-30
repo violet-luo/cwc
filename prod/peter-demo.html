@@ -1,0 +1,27 @@
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+</head>
+<body>
+<button>test</button>
+<script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DWs00000CvEVZ',
+				'Violet_s_CWC',
+				'https://agentforceweb.demo.my.site.com/ESWVioletsCWC1786042315207',
+				{
+					scrt2URL: 'https://agentforceweb.demo.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://agentforceweb.demo.my.site.com/ESWVioletsCWC1786042315207/assets/js/init.js' onload='initEmbeddedMessaging()'></script>
+</body>
+</html>
