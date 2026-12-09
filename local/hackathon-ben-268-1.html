@@ -1,0 +1,27 @@
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+</head>
+<body>
+	
+<script type='text/javascript'>
+	function initAgentforceMessaging() {
+		try {
+			agentforce_messaging.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			agentforce_messaging.init(
+				'00Dxx00XjPRALf6',
+				'Web_Bot_Chat_SCF',
+				'https://orgfarm-cfa4f31cbd.my.site-com.v68sn7p0in1307pqo87p2axuk06.wb.crm.dev:6101/ESWCWC1796847496178',
+				{
+					scrt2URL: 'https://scrt2-i-05b15da2796841183.sfwproxy.b.cvw-dataplane-test.aws-dev2-uswest2.aws.sfdc.cl:443'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://orgfarm-cfa4f31cbd.my.site-com.v68sn7p0in1307pqo87p2axuk06.wb.crm.dev:6101/ESWCWC1796847496178/assets/js/init.js' onload='initAgentforceMessaging()'></script>
+</body>
+</html>
