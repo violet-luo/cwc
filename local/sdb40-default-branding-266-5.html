@@ -1,0 +1,27 @@
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+</head>
+<body>
+	
+<script type='text/javascript'>
+	function initAgentforceMessaging() {
+		try {
+			agentforce_messaging.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			agentforce_messaging.init(
+				'00DoB000001rc6b',
+				'CWC2',
+				'https://orgfarm-355a0005d5.my.site-com.ypjt0w87r5oe1l26jh4kb9brf07br.wa.crm.dev:6101/ESWCWC1795369064153',
+				{
+					scrt2URL: 'https://orgfarm-d204461097.test2.my.pc-rnd.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://orgfarm-355a0005d5.my.site-com.ypjt0w87r5oe1l26jh4kb9brf07br.wa.crm.dev:6101/ESWCWC1795369064153/assets/js/init.js' onload='initAgentforceMessaging()'></script>
+</body>
+</html>
